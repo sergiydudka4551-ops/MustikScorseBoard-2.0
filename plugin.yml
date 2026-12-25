@@ -1,0 +1,12 @@
+name: MustikScorsBoard
+version: '1.0'
+main: me.mustik.board.MustikScorsBoard
+api-version: '1.21.11'
+commands:
+  mstat:
+    description: Клан и валюты игрока
+    usage: "/mstat <ник> <clan|balance|rilliks|romashki> <значение>"
+    permission: mustikboard.admin
+permissions:
+  mustikboard.admin:
+    default: op
